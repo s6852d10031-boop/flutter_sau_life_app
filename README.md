@@ -1,17 +1,10 @@
-# flutter_sau_life_app
+# Mobile Application  by Flutter/Dart
 
-A new Flutter project.
+##  โปรเจ็กต์แสดงหน้า  Home, Login, Signup โดยเน้น UI เป็นหลัก
 
-## Getting Started
+<kbd><img width="250"  alt="localhost_5103_(iPhone 14 Pro Max)" src="https://github.com/user-attachments/assets/48c08f7c-38eb-4837-b607-d648d0260e72" /></kbd>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<kbd><img width="250"  alt="localhost_5103_(iPhone 14 Pro Max) (1)" src="https://github.com/user-attachments/assets/f3e1af9d-caae-426a-bcf2-f6012e94fc2b" /></kbd>
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<kbd><img width="250"  alt="localhost_5103_(iPhone 14 Pro Max) (2)" src="https://github.com/user-attachments/assets/75baaf10-2328-42be-9a2f-b3555b2eefef" /></kbd>
